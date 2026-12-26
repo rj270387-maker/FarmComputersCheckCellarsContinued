@@ -1,0 +1,10 @@
+﻿{
+  "Name": "Farm Computers Check Cellars Continued",
+  "Author": "RJohnDev",
+  "Version": "1.1.0",
+  "Description": "Modifies Farm Computers to check casks and machines in all cellars on 1.6+.",
+  "UniqueID": "RJohnDev.FarmComputersCheckCellarsContinued",
+  "EntryDll": "FarmComputersCheckCellars.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [ "Nexus:0" ]
+}
